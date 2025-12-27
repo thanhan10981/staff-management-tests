@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Attendance Automation">
+    <test name="HRM Attendance">
+        <classes>
+            <class name="tests.AttendanceCheckInTest"></class>
+            <class name="tests.AttendanceQrErrorTest"></class>
+            <class name="tests.AttendanceQrTest"></class>
+            <class name="tests.AttendanceMonthlyStatTest"></class>
+            <class name="tests.AttendanceHistoryTest"></class>
+            <class name="tests.AttendanceCheckOutTest"></class>
+            <class name="tests.AttendanceQrScanTest"></class>
+            <class name="tests.AttendanceTest"></class>
+        </classes>
+    </test>
+</suite>
