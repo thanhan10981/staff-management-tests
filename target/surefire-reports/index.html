@@ -1,0 +1,1556 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 17 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-SMS_Reporting_Automation_Suite" class="navigator-link">
+              <span class="suite-name border-failed">SMS Reporting Automation Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-SMS_Reporting_Automation_Suite" class="navigator-link ">
+                    <span>C:\Users\nghia\Downloads\sms-report-automation-java-33tc-fixed-v2\sms-report-automation-java\src\test\resources\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-SMS_Reporting_Automation_Suite" class="navigator-link ">
+                    <span class="test-stats">6 tests</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-SMS_Reporting_Automation_Suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-SMS_Reporting_Automation_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-SMS_Reporting_Automation_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-SMS_Reporting_Automation_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-SMS_Reporting_Automation_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">30 methods, 17 failed,   13 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-SMS_Reporting_Automation_Suite" class="hide-methods failed suite-SMS_Reporting_Automation_Suite"> (hide)</a> <!-- hide-methods failed suite-SMS_Reporting_Automation_Suite -->
+                      <a href="#" panel-name="suite-SMS_Reporting_Automation_Suite" class="show-methods failed suite-SMS_Reporting_Automation_Suite"> (show)</a> <!-- show-methods failed suite-SMS_Reporting_Automation_Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-SMS_Reporting_Automation_Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SMS_Reporting_Automation_Suite" title="com.sms.automation.tests.AttendanceAndScheduleMoreTest" class="method navigator-link" hash-for-method="shouldChangeTimeRangeAndStillShowScheduleTable">shouldChangeTimeRangeAndStillShowScheduleTable</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SMS_Reporting_Automation_Suite" title="com.sms.automation.tests.AttendanceAndScheduleMoreTest" class="method navigator-link" hash-for-method="shouldChangeTimeRangeInAttendancePopup">shouldChangeTimeRangeInAttendancePopup</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SMS_Reporting_Automation_Suite" title="com.sms.automation.tests.AttendanceAndScheduleMoreTest" class="method navigator-link" hash-for-method="shouldChangeTimeRangeInScheduleReport">shouldChangeTimeRangeInScheduleReport</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SMS_Reporting_Automation_Suite" title="com.sms.automation.tests.AttendanceAndScheduleMoreTest" class="method navigator-link" hash-for-method="shouldFilterAttendanceByKhoa">shouldFilterAttendanceByKhoa</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SMS_Reporting_Automation_Suite" title="com.sms.automation.tests.AttendanceAndScheduleMoreTest" class="method navigator-link" hash-for-method="shouldFilterAttendanceByPhongBan">shouldFilterAttendanceByPhongBan</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SMS_Reporting_Automation_Suite" title="com.sms.automation.tests.ReportingAndHrMoreTest" class="method navigator-link" hash-for-method="shouldFilterHrReportByChucVu">shouldFilterHrReportByChucVu</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SMS_Reporting_Automation_Suite" title="com.sms.automation.tests.ReportingAndHrMoreTest" class="method navigator-link" hash-for-method="shouldFilterHrReportByKhoa">shouldFilterHrReportByKhoa</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SMS_Reporting_Automation_Suite" title="com.sms.automation.tests.ReportingAndHrMoreTest" class="method navigator-link" hash-for-method="shouldFilterHrReportByMultipleFilters">shouldFilterHrReportByMultipleFilters</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SMS_Reporting_Automation_Suite" title="com.sms.automation.tests.ReportingAndHrMoreTest" class="method navigator-link" hash-for-method="shouldFilterHrReportByPhongBan">shouldFilterHrReportByPhongBan</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SMS_Reporting_Automation_Suite" title="com.sms.automation.tests.AttendanceAndScheduleMoreTest" class="method navigator-link" hash-for-method="shouldFilterScheduleByCaLamAndRenderTable">shouldFilterScheduleByCaLamAndRenderTable</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SMS_Reporting_Automation_Suite" title="com.sms.automation.tests.AttendanceAndScheduleMoreTest" class="method navigator-link" hash-for-method="shouldFilterScheduleByChucVuAndRenderTable">shouldFilterScheduleByChucVuAndRenderTable</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SMS_Reporting_Automation_Suite" title="com.sms.automation.tests.AttendanceAndScheduleMoreTest" class="method navigator-link" hash-for-method="shouldFilterScheduleByKhoaPhongBanChucVuAndRenderTable">shouldFilterScheduleByKhoaPhongBanChucVuAndRenderTable</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SMS_Reporting_Automation_Suite" title="com.sms.automation.tests.AttendanceAndScheduleMoreTest" class="method navigator-link" hash-for-method="shouldOpenAttendancePopupAndShowBasicUI">shouldOpenAttendancePopupAndShowBasicUI</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SMS_Reporting_Automation_Suite" title="com.sms.automation.tests.ReportingAndHrMoreTest" class="method navigator-link" hash-for-method="shouldOpenHrReportPopupAndShowBasicUI">shouldOpenHrReportPopupAndShowBasicUI</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SMS_Reporting_Automation_Suite" title="com.sms.automation.tests.AttendanceAndScheduleMoreTest" class="method navigator-link" hash-for-method="shouldOpenScheduleReportPopupAndShowBasicUI">shouldOpenScheduleReportPopupAndShowBasicUI</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SMS_Reporting_Automation_Suite" title="com.sms.automation.tests.ReportingAndHrMoreTest" class="method navigator-link" hash-for-method="shouldShowAllReportCardsAndViewButtons">shouldShowAllReportCardsAndViewButtons</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SMS_Reporting_Automation_Suite" title="com.sms.automation.tests.AttendanceAndScheduleMoreTest" class="method navigator-link" hash-for-method="shouldShowDefaultTimeRangeAndStats">shouldShowDefaultTimeRangeAndStats</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-SMS_Reporting_Automation_Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-SMS_Reporting_Automation_Suite" class="hide-methods passed suite-SMS_Reporting_Automation_Suite"> (hide)</a> <!-- hide-methods passed suite-SMS_Reporting_Automation_Suite -->
+                      <a href="#" panel-name="suite-SMS_Reporting_Automation_Suite" class="show-methods passed suite-SMS_Reporting_Automation_Suite"> (show)</a> <!-- show-methods passed suite-SMS_Reporting_Automation_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-SMS_Reporting_Automation_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SMS_Reporting_Automation_Suite" title="com.sms.automation.tests.ReportingAndHrMoreTest" class="method navigator-link" hash-for-method="shouldCloseReportPopupWhenPressEsc">shouldCloseReportPopupWhenPressEsc</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SMS_Reporting_Automation_Suite" title="com.sms.automation.tests.DepartmentEmployeeReportTest" class="method navigator-link" hash-for-method="shouldExportExcelFromDepartmentEmployeeReport">shouldExportExcelFromDepartmentEmployeeReport</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SMS_Reporting_Automation_Suite" title="com.sms.automation.tests.ScheduleReportTest" class="method navigator-link" hash-for-method="shouldExportExcelFromScheduleReport">shouldExportExcelFromScheduleReport</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SMS_Reporting_Automation_Suite" title="com.sms.automation.tests.ReportingAndHrMoreTest" class="method navigator-link" hash-for-method="shouldMatchTotalCountLabelWithRowCountIfAvailable">shouldMatchTotalCountLabelWithRowCountIfAvailable</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SMS_Reporting_Automation_Suite" title="com.sms.automation.tests.DepartmentEmployeeReportTest" class="method navigator-link" hash-for-method="shouldOpenPrintWindowWhenExportPdfFromDepartmentEmployeeReport">shouldOpenPrintWindowWhenExportPdfFromDepartmentEmployeeReport</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SMS_Reporting_Automation_Suite" title="com.sms.automation.tests.ScheduleReportTest" class="method navigator-link" hash-for-method="shouldOpenPrintWindowWhenExportPdfFromScheduleReport">shouldOpenPrintWindowWhenExportPdfFromScheduleReport</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SMS_Reporting_Automation_Suite" title="com.sms.automation.tests.ReportingSmokeTest" class="method navigator-link" hash-for-method="shouldOpenReportingPageAndOpenCloseRequiredPopups">shouldOpenReportingPageAndOpenCloseRequiredPopups</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SMS_Reporting_Automation_Suite" title="com.sms.automation.tests.ReportingAndHrMoreTest" class="method navigator-link" hash-for-method="shouldRedirectToLoginWhenOpenReportsWithoutLogin">shouldRedirectToLoginWhenOpenReportsWithoutLogin</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SMS_Reporting_Automation_Suite" title="com.sms.automation.tests.ReportingAndHrMoreTest" class="method navigator-link" hash-for-method="shouldReloadPhongBanOptionsWhenSelectKhoaInHrReport">shouldReloadPhongBanOptionsWhenSelectKhoaInHrReport</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SMS_Reporting_Automation_Suite" title="com.sms.automation.tests.AttendanceAndScheduleMoreTest" class="method navigator-link" hash-for-method="shouldReloadPhongBanOptionsWhenSelectKhoaInSchedule">shouldReloadPhongBanOptionsWhenSelectKhoaInSchedule</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SMS_Reporting_Automation_Suite" title="com.sms.automation.tests.ReportingAndHrMoreTest" class="method navigator-link" hash-for-method="shouldShowDefaultFiltersNotBlankInHrReport">shouldShowDefaultFiltersNotBlankInHrReport</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SMS_Reporting_Automation_Suite" title="com.sms.automation.tests.AttendanceStatisticsTest" class="method navigator-link" hash-for-method="shouldShowStatsAndDetailTableWhenPickSpecificDate">shouldShowStatsAndDetailTableWhenPickSpecificDate</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SMS_Reporting_Automation_Suite" title="com.sms.automation.tests.AttendanceAndScheduleMoreTest" class="method navigator-link" hash-for-method="shouldShowSummarySectionInScheduleReport">shouldShowSummarySectionInScheduleReport</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-SMS_Reporting_Automation_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-SMS_Reporting_Automation_Suite" class="panel SMS_Reporting_Automation_Suite">
+          <div class="suite-SMS_Reporting_Automation_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.sms.automation.tests.ReportingAndHrMoreTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="shouldFilterHrReportByChucVu">
+                  </a> <!-- shouldFilterHrReportByChucVu -->
+                  <span class="method-name">shouldFilterHrReportByChucVu</span>
+                  <div class="stack-trace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;select[formcontrolname=&apos;viTri&apos;]&quot;}
+  (Session info: chrome=143.0.7499.170)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.23.1&apos;, revision: &apos;656257d8e9&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [b3cb30278637393749a64d0101270056, findElement {using=css selector, value=select[formcontrolname=&apos;viTri&apos;]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.170, chrome: {chromedriverVersion: 143.0.7499.169 (164b20aab62..., userDataDir: C:\Users\nghia\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63544}, goog:processID: 28480, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63544/devtoo..., se:cdpVersion: 143.0.7499.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b3cb30278637393749a64d0101270056
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+	at com.sms.automation.tests.ReportingAndHrMoreTest.selectFirstSpecificOption(ReportingAndHrMoreTest.java:39)
+	at com.sms.automation.tests.ReportingAndHrMoreTest.shouldFilterHrReportByChucVu(ReportingAndHrMoreTest.java:283)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(HR-006)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shouldFilterHrReportByKhoa">
+                  </a> <!-- shouldFilterHrReportByKhoa -->
+                  <span class="method-name">shouldFilterHrReportByKhoa</span>
+                  <div class="stack-trace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;select[formcontrolname=&apos;khoa&apos;]&quot;}
+  (Session info: chrome=143.0.7499.170)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.23.1&apos;, revision: &apos;656257d8e9&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6d3824264d96e4aed8928eb880c1ed98, findElement {using=css selector, value=select[formcontrolname=&apos;khoa&apos;]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.170, chrome: {chromedriverVersion: 143.0.7499.169 (164b20aab62..., userDataDir: C:\Users\nghia\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55056}, goog:processID: 32708, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55056/devtoo..., se:cdpVersion: 143.0.7499.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6d3824264d96e4aed8928eb880c1ed98
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+	at com.sms.automation.tests.ReportingAndHrMoreTest.selectFirstSpecificOption(ReportingAndHrMoreTest.java:39)
+	at com.sms.automation.tests.ReportingAndHrMoreTest.shouldFilterHrReportByKhoa(ReportingAndHrMoreTest.java:233)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(HR-004)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shouldFilterHrReportByMultipleFilters">
+                  </a> <!-- shouldFilterHrReportByMultipleFilters -->
+                  <span class="method-name">shouldFilterHrReportByMultipleFilters</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.cssSelector: div.popup-container table (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.23.1&apos;, revision: &apos;656257d8e9&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.170, chrome: {chromedriverVersion: 143.0.7499.169 (164b20aab62..., userDataDir: C:\Users\nghia\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52674}, goog:processID: 30500, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52674/devtoo..., se:cdpVersion: 143.0.7499.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7d287eff8b36a7f8d7c01ab429a27688
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.sms.automation.utils.WaitUtils.visible(WaitUtils.java:21)
+	at com.sms.automation.tests.ReportingAndHrMoreTest.shouldFilterHrReportByMultipleFilters(ReportingAndHrMoreTest.java:317)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(HR-007)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shouldFilterHrReportByPhongBan">
+                  </a> <!-- shouldFilterHrReportByPhongBan -->
+                  <span class="method-name">shouldFilterHrReportByPhongBan</span>
+                  <div class="stack-trace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;select[formcontrolname=&apos;phongBan&apos;]&quot;}
+  (Session info: chrome=143.0.7499.170)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.23.1&apos;, revision: &apos;656257d8e9&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f188186f8acdbdf0521c90f2ec5e942d, findElement {using=css selector, value=select[formcontrolname=&apos;phongBan&apos;]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.170, chrome: {chromedriverVersion: 143.0.7499.169 (164b20aab62..., userDataDir: C:\Users\nghia\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50871}, goog:processID: 16076, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50871/devtoo..., se:cdpVersion: 143.0.7499.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f188186f8acdbdf0521c90f2ec5e942d
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+	at com.sms.automation.tests.ReportingAndHrMoreTest.selectFirstSpecificOption(ReportingAndHrMoreTest.java:39)
+	at com.sms.automation.tests.ReportingAndHrMoreTest.shouldFilterHrReportByPhongBan(ReportingAndHrMoreTest.java:258)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(HR-005)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shouldOpenHrReportPopupAndShowBasicUI">
+                  </a> <!-- shouldOpenHrReportPopupAndShowBasicUI -->
+                  <span class="method-name">shouldOpenHrReportPopupAndShowBasicUI</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.cssSelector: select[formcontrolname=&apos;khoa&apos;] (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.23.1&apos;, revision: &apos;656257d8e9&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.170, chrome: {chromedriverVersion: 143.0.7499.169 (164b20aab62..., userDataDir: C:\Users\nghia\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51598}, goog:processID: 25500, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51598/devtoo..., se:cdpVersion: 143.0.7499.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 856ab70601a1b5f55b82b1fb613e30e5
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.sms.automation.utils.WaitUtils.visible(WaitUtils.java:21)
+	at com.sms.automation.tests.ReportingAndHrMoreTest.shouldOpenHrReportPopupAndShowBasicUI(ReportingAndHrMoreTest.java:149)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(HR-001)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shouldShowAllReportCardsAndViewButtons">
+                  </a> <!-- shouldShowAllReportCardsAndViewButtons -->
+                  <span class="method-name">shouldShowAllReportCardsAndViewButtons</span>
+                  <div class="stack-trace">java.lang.AssertionError: Expected &gt;= 6 report cards, but got: 0 expected [true] but found [false]
+	at com.sms.automation.tests.ReportingAndHrMoreTest.shouldShowAllReportCardsAndViewButtons(ReportingAndHrMoreTest.java:101)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(RPT-003)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-SMS_Reporting_Automation_Suite-class-failed -->
+          <div class="suite-SMS_Reporting_Automation_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.sms.automation.tests.AttendanceAndScheduleMoreTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="shouldChangeTimeRangeAndStillShowScheduleTable">
+                  </a> <!-- shouldChangeTimeRangeAndStillShowScheduleTable -->
+                  <span class="method-name">shouldChangeTimeRangeAndStillShowScheduleTable</span>
+                  <div class="stack-trace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;select#timeRange&quot;}
+  (Session info: chrome=143.0.7499.170)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.23.1&apos;, revision: &apos;656257d8e9&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0ec1f67521cb02478a2ca409fd213d2f, findElement {using=css selector, value=select#timeRange}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.170, chrome: {chromedriverVersion: 143.0.7499.169 (164b20aab62..., userDataDir: C:\Users\nghia\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57436}, goog:processID: 26900, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57436/devtoo..., se:cdpVersion: 143.0.7499.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0ec1f67521cb02478a2ca409fd213d2f
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+	at com.sms.automation.tests.AttendanceAndScheduleMoreTest.selectDifferentOptionByIndex(AttendanceAndScheduleMoreTest.java:65)
+	at com.sms.automation.tests.AttendanceAndScheduleMoreTest.shouldChangeTimeRangeAndStillShowScheduleTable(AttendanceAndScheduleMoreTest.java:301)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(SCH-003)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shouldChangeTimeRangeInAttendancePopup">
+                  </a> <!-- shouldChangeTimeRangeInAttendancePopup -->
+                  <span class="method-name">shouldChangeTimeRangeInAttendancePopup</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.cssSelector: div.popup-container table (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.23.1&apos;, revision: &apos;656257d8e9&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.170, chrome: {chromedriverVersion: 143.0.7499.169 (164b20aab62..., userDataDir: C:\Users\nghia\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65083}, goog:processID: 31428, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65083/devtoo..., se:cdpVersion: 143.0.7499.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 9b18e31d475236ce29cb45d9c2e4ba33
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.sms.automation.utils.WaitUtils.visible(WaitUtils.java:21)
+	at com.sms.automation.tests.AttendanceAndScheduleMoreTest.shouldChangeTimeRangeInAttendancePopup(AttendanceAndScheduleMoreTest.java:162)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(ATT-003)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shouldChangeTimeRangeInScheduleReport">
+                  </a> <!-- shouldChangeTimeRangeInScheduleReport -->
+                  <span class="method-name">shouldChangeTimeRangeInScheduleReport</span>
+                  <div class="stack-trace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;select#timeRange&quot;}
+  (Session info: chrome=143.0.7499.170)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.23.1&apos;, revision: &apos;656257d8e9&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [21aed53cfc00e9e3bff380de741a778a, findElement {using=css selector, value=select#timeRange}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.170, chrome: {chromedriverVersion: 143.0.7499.169 (164b20aab62..., userDataDir: C:\Users\nghia\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57522}, goog:processID: 28844, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57522/devtoo..., se:cdpVersion: 143.0.7499.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 21aed53cfc00e9e3bff380de741a778a
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+	at com.sms.automation.tests.AttendanceAndScheduleMoreTest.selectDifferentOptionByIndex(AttendanceAndScheduleMoreTest.java:65)
+	at com.sms.automation.tests.AttendanceAndScheduleMoreTest.shouldChangeTimeRangeInScheduleReport(AttendanceAndScheduleMoreTest.java:272)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(SCH-002)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shouldFilterAttendanceByKhoa">
+                  </a> <!-- shouldFilterAttendanceByKhoa -->
+                  <span class="method-name">shouldFilterAttendanceByKhoa</span>
+                  <div class="stack-trace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//label[normalize-space()=&apos;Khoa&apos;]/following-sibling::select&quot;}
+  (Session info: chrome=143.0.7499.170)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.23.1&apos;, revision: &apos;656257d8e9&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [3596f164f37fed53727e5bf6eacaa4de, findElement {using=xpath, value=//label[normalize-space()=&apos;Khoa&apos;]/following-sibling::select}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.170, chrome: {chromedriverVersion: 143.0.7499.169 (164b20aab62..., userDataDir: C:\Users\nghia\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56537}, goog:processID: 18956, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56537/devtoo..., se:cdpVersion: 143.0.7499.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 3596f164f37fed53727e5bf6eacaa4de
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+	at com.sms.automation.tests.AttendanceAndScheduleMoreTest.selectFirstSpecificOption(AttendanceAndScheduleMoreTest.java:44)
+	at com.sms.automation.tests.AttendanceAndScheduleMoreTest.shouldFilterAttendanceByKhoa(AttendanceAndScheduleMoreTest.java:185)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(ATT-004)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shouldFilterAttendanceByPhongBan">
+                  </a> <!-- shouldFilterAttendanceByPhongBan -->
+                  <span class="method-name">shouldFilterAttendanceByPhongBan</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.cssSelector: div.popup-container table (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.23.1&apos;, revision: &apos;656257d8e9&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.170, chrome: {chromedriverVersion: 143.0.7499.169 (164b20aab62..., userDataDir: C:\Users\nghia\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55290}, goog:processID: 30824, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55290/devtoo..., se:cdpVersion: 143.0.7499.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 534b6ce3f3f2635ad76d26654742650d
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.sms.automation.utils.WaitUtils.visible(WaitUtils.java:21)
+	at com.sms.automation.tests.AttendanceAndScheduleMoreTest.shouldFilterAttendanceByPhongBan(AttendanceAndScheduleMoreTest.java:213)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(ATT-005)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shouldFilterScheduleByCaLamAndRenderTable">
+                  </a> <!-- shouldFilterScheduleByCaLamAndRenderTable -->
+                  <span class="method-name">shouldFilterScheduleByCaLamAndRenderTable</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.cssSelector: div.popup-container table (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.23.1&apos;, revision: &apos;656257d8e9&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.170, chrome: {chromedriverVersion: 143.0.7499.169 (164b20aab62..., userDataDir: C:\Users\nghia\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57345}, goog:processID: 30652, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57345/devtoo..., se:cdpVersion: 143.0.7499.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 12ab14ab830262c4585f67e458d90c40
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.sms.automation.utils.WaitUtils.visible(WaitUtils.java:21)
+	at com.sms.automation.tests.AttendanceAndScheduleMoreTest.shouldFilterScheduleByCaLamAndRenderTable(AttendanceAndScheduleMoreTest.java:393)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(SCH-006)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shouldFilterScheduleByChucVuAndRenderTable">
+                  </a> <!-- shouldFilterScheduleByChucVuAndRenderTable -->
+                  <span class="method-name">shouldFilterScheduleByChucVuAndRenderTable</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.cssSelector: div.popup-container table (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.23.1&apos;, revision: &apos;656257d8e9&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.170, chrome: {chromedriverVersion: 143.0.7499.169 (164b20aab62..., userDataDir: C:\Users\nghia\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61386}, goog:processID: 2380, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61386/devtoo..., se:cdpVersion: 143.0.7499.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: cabffcfb326f8afebe60f6c9f37d0293
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.sms.automation.utils.WaitUtils.visible(WaitUtils.java:21)
+	at com.sms.automation.tests.AttendanceAndScheduleMoreTest.shouldFilterScheduleByChucVuAndRenderTable(AttendanceAndScheduleMoreTest.java:425)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(SCH-007)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shouldFilterScheduleByKhoaPhongBanChucVuAndRenderTable">
+                  </a> <!-- shouldFilterScheduleByKhoaPhongBanChucVuAndRenderTable -->
+                  <span class="method-name">shouldFilterScheduleByKhoaPhongBanChucVuAndRenderTable</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.cssSelector: div.popup-container table (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.23.1&apos;, revision: &apos;656257d8e9&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.170, chrome: {chromedriverVersion: 143.0.7499.169 (164b20aab62..., userDataDir: C:\Users\nghia\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52160}, goog:processID: 24340, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52160/devtoo..., se:cdpVersion: 143.0.7499.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f3a9005aa3f34dcf0dd8ef1a7c28ae55
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.sms.automation.utils.WaitUtils.visible(WaitUtils.java:21)
+	at com.sms.automation.tests.AttendanceAndScheduleMoreTest.shouldFilterScheduleByKhoaPhongBanChucVuAndRenderTable(AttendanceAndScheduleMoreTest.java:337)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(SCH-004)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shouldOpenAttendancePopupAndShowBasicUI">
+                  </a> <!-- shouldOpenAttendancePopupAndShowBasicUI -->
+                  <span class="method-name">shouldOpenAttendancePopupAndShowBasicUI</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: //label[normalize-space()=&apos;Khoa&apos;]/following-sibling::select (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.23.1&apos;, revision: &apos;656257d8e9&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.170, chrome: {chromedriverVersion: 143.0.7499.169 (164b20aab62..., userDataDir: C:\Users\nghia\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53209}, goog:processID: 24172, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53209/devtoo..., se:cdpVersion: 143.0.7499.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 580ea436cb47953a7b1c5d86c68e4731
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.sms.automation.utils.WaitUtils.visible(WaitUtils.java:21)
+	at com.sms.automation.tests.AttendanceAndScheduleMoreTest.shouldOpenAttendancePopupAndShowBasicUI(AttendanceAndScheduleMoreTest.java:103)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(ATT-001)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shouldOpenScheduleReportPopupAndShowBasicUI">
+                  </a> <!-- shouldOpenScheduleReportPopupAndShowBasicUI -->
+                  <span class="method-name">shouldOpenScheduleReportPopupAndShowBasicUI</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.cssSelector: select#timeRange (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.23.1&apos;, revision: &apos;656257d8e9&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.170, chrome: {chromedriverVersion: 143.0.7499.169 (164b20aab62..., userDataDir: C:\Users\nghia\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55379}, goog:processID: 29032, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55379/devtoo..., se:cdpVersion: 143.0.7499.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 41f8f91740ad2015b967661c7b63afbd
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.sms.automation.utils.WaitUtils.visible(WaitUtils.java:21)
+	at com.sms.automation.tests.AttendanceAndScheduleMoreTest.shouldOpenScheduleReportPopupAndShowBasicUI(AttendanceAndScheduleMoreTest.java:243)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(SCH-001)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shouldShowDefaultTimeRangeAndStats">
+                  </a> <!-- shouldShowDefaultTimeRangeAndStats -->
+                  <span class="method-name">shouldShowDefaultTimeRangeAndStats</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.cssSelector: div.popup-container table (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.23.1&apos;, revision: &apos;656257d8e9&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.170, chrome: {chromedriverVersion: 143.0.7499.169 (164b20aab62..., userDataDir: C:\Users\nghia\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55599}, goog:processID: 28368, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55599/devtoo..., se:cdpVersion: 143.0.7499.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ae4ada902b0297beeb4e6e227b256589
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.sms.automation.utils.WaitUtils.visible(WaitUtils.java:21)
+	at com.sms.automation.tests.AttendanceAndScheduleMoreTest.shouldShowDefaultTimeRangeAndStats(AttendanceAndScheduleMoreTest.java:138)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(ATT-002)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-SMS_Reporting_Automation_Suite-class-failed -->
+          <div class="suite-SMS_Reporting_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.sms.automation.tests.ReportingAndHrMoreTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="shouldCloseReportPopupWhenPressEsc">
+                  </a> <!-- shouldCloseReportPopupWhenPressEsc -->
+                  <span class="method-name">shouldCloseReportPopupWhenPressEsc</span>
+                  <em>
+(RPT-007)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shouldMatchTotalCountLabelWithRowCountIfAvailable">
+                  </a> <!-- shouldMatchTotalCountLabelWithRowCountIfAvailable -->
+                  <span class="method-name">shouldMatchTotalCountLabelWithRowCountIfAvailable</span>
+                  <em>
+(HR-009)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shouldRedirectToLoginWhenOpenReportsWithoutLogin">
+                  </a> <!-- shouldRedirectToLoginWhenOpenReportsWithoutLogin -->
+                  <span class="method-name">shouldRedirectToLoginWhenOpenReportsWithoutLogin</span>
+                  <em>
+(RPT-002)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shouldReloadPhongBanOptionsWhenSelectKhoaInHrReport">
+                  </a> <!-- shouldReloadPhongBanOptionsWhenSelectKhoaInHrReport -->
+                  <span class="method-name">shouldReloadPhongBanOptionsWhenSelectKhoaInHrReport</span>
+                  <em>
+(HR-003)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shouldShowDefaultFiltersNotBlankInHrReport">
+                  </a> <!-- shouldShowDefaultFiltersNotBlankInHrReport -->
+                  <span class="method-name">shouldShowDefaultFiltersNotBlankInHrReport</span>
+                  <em>
+(HR-002)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-SMS_Reporting_Automation_Suite-class-passed -->
+          <div class="suite-SMS_Reporting_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.sms.automation.tests.DepartmentEmployeeReportTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="shouldExportExcelFromDepartmentEmployeeReport">
+                  </a> <!-- shouldExportExcelFromDepartmentEmployeeReport -->
+                  <span class="method-name">shouldExportExcelFromDepartmentEmployeeReport</span>
+                  <em>
+(HR-010)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shouldOpenPrintWindowWhenExportPdfFromDepartmentEmployeeReport">
+                  </a> <!-- shouldOpenPrintWindowWhenExportPdfFromDepartmentEmployeeReport -->
+                  <span class="method-name">shouldOpenPrintWindowWhenExportPdfFromDepartmentEmployeeReport</span>
+                  <em>
+(HR-011)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-SMS_Reporting_Automation_Suite-class-passed -->
+          <div class="suite-SMS_Reporting_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.sms.automation.tests.AttendanceAndScheduleMoreTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="shouldReloadPhongBanOptionsWhenSelectKhoaInSchedule">
+                  </a> <!-- shouldReloadPhongBanOptionsWhenSelectKhoaInSchedule -->
+                  <span class="method-name">shouldReloadPhongBanOptionsWhenSelectKhoaInSchedule</span>
+                  <em>
+(SCH-005)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shouldShowSummarySectionInScheduleReport">
+                  </a> <!-- shouldShowSummarySectionInScheduleReport -->
+                  <span class="method-name">shouldShowSummarySectionInScheduleReport</span>
+                  <em>
+(SCH-010)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-SMS_Reporting_Automation_Suite-class-passed -->
+          <div class="suite-SMS_Reporting_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.sms.automation.tests.ReportingSmokeTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="shouldOpenReportingPageAndOpenCloseRequiredPopups">
+                  </a> <!-- shouldOpenReportingPageAndOpenCloseRequiredPopups -->
+                  <span class="method-name">shouldOpenReportingPageAndOpenCloseRequiredPopups</span>
+                  <em>
+(RPT-001;RPT-004;RPT-005;RPT-006)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-SMS_Reporting_Automation_Suite-class-passed -->
+          <div class="suite-SMS_Reporting_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.sms.automation.tests.AttendanceStatisticsTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="shouldShowStatsAndDetailTableWhenPickSpecificDate">
+                  </a> <!-- shouldShowStatsAndDetailTableWhenPickSpecificDate -->
+                  <span class="method-name">shouldShowStatsAndDetailTableWhenPickSpecificDate</span>
+                  <em>
+(ATT-006)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-SMS_Reporting_Automation_Suite-class-passed -->
+          <div class="suite-SMS_Reporting_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.sms.automation.tests.ScheduleReportTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="shouldExportExcelFromScheduleReport">
+                  </a> <!-- shouldExportExcelFromScheduleReport -->
+                  <span class="method-name">shouldExportExcelFromScheduleReport</span>
+                  <em>
+(SCH-011)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shouldOpenPrintWindowWhenExportPdfFromScheduleReport">
+                  </a> <!-- shouldOpenPrintWindowWhenExportPdfFromScheduleReport -->
+                  <span class="method-name">shouldOpenPrintWindowWhenExportPdfFromScheduleReport</span>
+                  <em>
+(SCH-012)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-SMS_Reporting_Automation_Suite-class-passed -->
+        </div> <!-- panel SMS_Reporting_Automation_Suite -->
+        <div panel-name="test-xml-SMS_Reporting_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\nghia\Downloads\sms-report-automation-java-33tc-fixed-v2\sms-report-automation-java\src\test\resources\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;SMS Reporting Automation Suite&quot; guice-stage=&quot;DEVELOPMENT&quot; verbose=&quot;0&quot;&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;com.sms.automation.listeners.TestCaseConsoleListener&quot;/&gt;
+  &lt;/listeners&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Reporting - Smoke&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.sms.automation.tests.ReportingSmokeTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Reporting - Smoke --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Reporting - Department Employee Report&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.sms.automation.tests.DepartmentEmployeeReportTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Reporting - Department Employee Report --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Reporting - Attendance Statistics&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.sms.automation.tests.AttendanceStatisticsTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Reporting - Attendance Statistics --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Reporting - Schedule Report&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.sms.automation.tests.ScheduleReportTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Reporting - Schedule Report --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Reporting - Reports + HR (More)&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.sms.automation.tests.ReportingAndHrMoreTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Reporting - Reports + HR (More) --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Reporting - Attendance + Schedule (More)&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.sms.automation.tests.AttendanceAndScheduleMoreTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Reporting - Attendance + Schedule (More) --&gt;
+&lt;/suite&gt; &lt;!-- SMS Reporting Automation Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-SMS_Reporting_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for SMS Reporting Automation Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Reporting - Smoke (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Reporting - Department Employee Report (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Reporting - Attendance Statistics (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Reporting - Schedule Report (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Reporting - Reports + HR (More) (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Reporting - Attendance + Schedule (More) (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-SMS_Reporting_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for SMS Reporting Automation Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-SMS_Reporting_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for SMS Reporting Automation Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_SMS_Reporting_Automation_Suite');
+function tableData_SMS_Reporting_Automation_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(30);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'shouldFilterScheduleByKhoaPhongBanChucVuAndRenderTable')
+data.setCell(0, 2, 'com.sms.automation.tests.AttendanceAndScheduleMoreTest')
+data.setCell(0, 3, 25116);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'shouldFilterHrReportByMultipleFilters')
+data.setCell(1, 2, 'com.sms.automation.tests.ReportingAndHrMoreTest')
+data.setCell(1, 3, 24361);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'shouldFilterScheduleByCaLamAndRenderTable')
+data.setCell(2, 2, 'com.sms.automation.tests.AttendanceAndScheduleMoreTest')
+data.setCell(2, 3, 24240);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'shouldFilterScheduleByChucVuAndRenderTable')
+data.setCell(3, 2, 'com.sms.automation.tests.AttendanceAndScheduleMoreTest')
+data.setCell(3, 3, 23573);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'shouldShowDefaultTimeRangeAndStats')
+data.setCell(4, 2, 'com.sms.automation.tests.AttendanceAndScheduleMoreTest')
+data.setCell(4, 3, 22982);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'shouldOpenHrReportPopupAndShowBasicUI')
+data.setCell(5, 2, 'com.sms.automation.tests.ReportingAndHrMoreTest')
+data.setCell(5, 3, 22886);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'shouldChangeTimeRangeInAttendancePopup')
+data.setCell(6, 2, 'com.sms.automation.tests.AttendanceAndScheduleMoreTest')
+data.setCell(6, 3, 22753);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'shouldFilterAttendanceByPhongBan')
+data.setCell(7, 2, 'com.sms.automation.tests.AttendanceAndScheduleMoreTest')
+data.setCell(7, 3, 22692);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'shouldOpenScheduleReportPopupAndShowBasicUI')
+data.setCell(8, 2, 'com.sms.automation.tests.AttendanceAndScheduleMoreTest')
+data.setCell(8, 3, 22686);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'shouldOpenAttendancePopupAndShowBasicUI')
+data.setCell(9, 2, 'com.sms.automation.tests.AttendanceAndScheduleMoreTest')
+data.setCell(9, 3, 22664);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'shouldExportExcelFromScheduleReport')
+data.setCell(10, 2, 'com.sms.automation.tests.ScheduleReportTest')
+data.setCell(10, 3, 5627);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'shouldOpenPrintWindowWhenExportPdfFromDepartmentEmployeeReport')
+data.setCell(11, 2, 'com.sms.automation.tests.DepartmentEmployeeReportTest')
+data.setCell(11, 3, 4846);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'shouldOpenPrintWindowWhenExportPdfFromScheduleReport')
+data.setCell(12, 2, 'com.sms.automation.tests.ScheduleReportTest')
+data.setCell(12, 3, 4767);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'shouldExportExcelFromDepartmentEmployeeReport')
+data.setCell(13, 2, 'com.sms.automation.tests.DepartmentEmployeeReportTest')
+data.setCell(13, 3, 4273);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'shouldReloadPhongBanOptionsWhenSelectKhoaInSchedule')
+data.setCell(14, 2, 'com.sms.automation.tests.AttendanceAndScheduleMoreTest')
+data.setCell(14, 3, 4124);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'shouldShowStatsAndDetailTableWhenPickSpecificDate')
+data.setCell(15, 2, 'com.sms.automation.tests.AttendanceStatisticsTest')
+data.setCell(15, 3, 3825);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'shouldOpenReportingPageAndOpenCloseRequiredPopups')
+data.setCell(16, 2, 'com.sms.automation.tests.ReportingSmokeTest')
+data.setCell(16, 3, 3547);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'shouldReloadPhongBanOptionsWhenSelectKhoaInHrReport')
+data.setCell(17, 2, 'com.sms.automation.tests.ReportingAndHrMoreTest')
+data.setCell(17, 3, 3296);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'shouldMatchTotalCountLabelWithRowCountIfAvailable')
+data.setCell(18, 2, 'com.sms.automation.tests.ReportingAndHrMoreTest')
+data.setCell(18, 3, 3192);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'shouldChangeTimeRangeInScheduleReport')
+data.setCell(19, 2, 'com.sms.automation.tests.AttendanceAndScheduleMoreTest')
+data.setCell(19, 3, 2704);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'shouldShowSummarySectionInScheduleReport')
+data.setCell(20, 2, 'com.sms.automation.tests.AttendanceAndScheduleMoreTest')
+data.setCell(20, 3, 2626);
+data.setCell(21, 0, 21)
+data.setCell(21, 1, 'shouldChangeTimeRangeAndStillShowScheduleTable')
+data.setCell(21, 2, 'com.sms.automation.tests.AttendanceAndScheduleMoreTest')
+data.setCell(21, 3, 2617);
+data.setCell(22, 0, 22)
+data.setCell(22, 1, 'shouldShowDefaultFiltersNotBlankInHrReport')
+data.setCell(22, 2, 'com.sms.automation.tests.ReportingAndHrMoreTest')
+data.setCell(22, 3, 2605);
+data.setCell(23, 0, 23)
+data.setCell(23, 1, 'shouldFilterAttendanceByKhoa')
+data.setCell(23, 2, 'com.sms.automation.tests.AttendanceAndScheduleMoreTest')
+data.setCell(23, 3, 2516);
+data.setCell(24, 0, 24)
+data.setCell(24, 1, 'shouldCloseReportPopupWhenPressEsc')
+data.setCell(24, 2, 'com.sms.automation.tests.ReportingAndHrMoreTest')
+data.setCell(24, 3, 2507);
+data.setCell(25, 0, 25)
+data.setCell(25, 1, 'shouldFilterHrReportByChucVu')
+data.setCell(25, 2, 'com.sms.automation.tests.ReportingAndHrMoreTest')
+data.setCell(25, 3, 2488);
+data.setCell(26, 0, 26)
+data.setCell(26, 1, 'shouldFilterHrReportByPhongBan')
+data.setCell(26, 2, 'com.sms.automation.tests.ReportingAndHrMoreTest')
+data.setCell(26, 3, 2416);
+data.setCell(27, 0, 27)
+data.setCell(27, 1, 'shouldFilterHrReportByKhoa')
+data.setCell(27, 2, 'com.sms.automation.tests.ReportingAndHrMoreTest')
+data.setCell(27, 3, 2381);
+data.setCell(28, 0, 28)
+data.setCell(28, 1, 'shouldShowAllReportCardsAndViewButtons')
+data.setCell(28, 2, 'com.sms.automation.tests.ReportingAndHrMoreTest')
+data.setCell(28, 3, 2343);
+data.setCell(29, 0, 29)
+data.setCell(29, 1, 'shouldRedirectToLoginWhenOpenReportsWithoutLogin')
+data.setCell(29, 2, 'com.sms.automation.tests.ReportingAndHrMoreTest')
+data.setCell(29, 3, 2135);
+window.suiteTableData['SMS_Reporting_Automation_Suite']= { tableData: data, tableDiv: 'times-div-SMS_Reporting_Automation_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 4 minutes</span>
+              <div id="times-div-SMS_Reporting_Automation_Suite">
+              </div> <!-- times-div-SMS_Reporting_Automation_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-SMS_Reporting_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for SMS Reporting Automation Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-SMS_Reporting_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-SMS_Reporting_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.sms.automation.tests.ReportingSmokeTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">shouldOpenReportingPageAndOpenCloseRequiredPopups</span>
+                <span class="method-start">1314 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=shouldOpenReportingPageAndOpenCloseRequiredPopups status=SUCCESS method=ReportingSm...)</span>
+                <span class="method-start">4863 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.sms.automation.tests.DepartmentEmployeeReportTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">5317 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">shouldExportExcelFromDepartmentEmployeeReport</span>
+                <span class="method-start">6075 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=shouldExportExcelFromDepartmentEmployeeReport status=SUCCESS method=DepartmentEmplo...)</span>
+                <span class="method-start">10348 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">10676 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">shouldOpenPrintWindowWhenExportPdfFromDepartmentEmployeeReport</span>
+                <span class="method-start">11505 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=shouldOpenPrintWindowWhenExportPdfFromDepartmentEmployeeReport status=SUCCESS metho...)</span>
+                <span class="method-start">16351 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.sms.automation.tests.AttendanceStatisticsTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">16914 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">shouldShowStatsAndDetailTableWhenPickSpecificDate</span>
+                <span class="method-start">17790 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=shouldShowStatsAndDetailTableWhenPickSpecificDate status=SUCCESS method=AttendanceS...)</span>
+                <span class="method-start">21615 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.sms.automation.tests.ScheduleReportTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">21976 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">shouldExportExcelFromScheduleReport</span>
+                <span class="method-start">22708 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=shouldExportExcelFromScheduleReport status=SUCCESS method=ScheduleReportTest.should...)</span>
+                <span class="method-start">28335 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">28728 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">shouldOpenPrintWindowWhenExportPdfFromScheduleReport</span>
+                <span class="method-start">29546 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=shouldOpenPrintWindowWhenExportPdfFromScheduleReport status=SUCCESS method=Schedule...)</span>
+                <span class="method-start">34313 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.sms.automation.tests.ReportingAndHrMoreTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">34679 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">shouldCloseReportPopupWhenPressEsc</span>
+                <span class="method-start">35553 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=shouldCloseReportPopupWhenPressEsc status=SUCCESS method=ReportingAndHrMoreTest.sho...)</span>
+                <span class="method-start">38060 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">38415 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">shouldFilterHrReportByChucVu</span>
+                <span class="method-start">39159 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=shouldFilterHrReportByChucVu status=FAILURE method=ReportingAndHrMoreTest.shouldFil...)</span>
+                <span class="method-start">41651 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">41975 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">shouldFilterHrReportByKhoa</span>
+                <span class="method-start">42825 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=shouldFilterHrReportByKhoa status=FAILURE method=ReportingAndHrMoreTest.shouldFilte...)</span>
+                <span class="method-start">45207 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">45569 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">shouldFilterHrReportByMultipleFilters</span>
+                <span class="method-start">46324 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=shouldFilterHrReportByMultipleFilters status=FAILURE method=ReportingAndHrMoreTest....)</span>
+                <span class="method-start">70686 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">71088 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">shouldFilterHrReportByPhongBan</span>
+                <span class="method-start">71914 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=shouldFilterHrReportByPhongBan status=FAILURE method=ReportingAndHrMoreTest.shouldF...)</span>
+                <span class="method-start">74330 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">74686 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">shouldMatchTotalCountLabelWithRowCountIfAvailable</span>
+                <span class="method-start">75409 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=shouldMatchTotalCountLabelWithRowCountIfAvailable status=SUCCESS method=ReportingAn...)</span>
+                <span class="method-start">78601 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">78955 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">shouldOpenHrReportPopupAndShowBasicUI</span>
+                <span class="method-start">79777 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=shouldOpenHrReportPopupAndShowBasicUI status=FAILURE method=ReportingAndHrMoreTest....)</span>
+                <span class="method-start">102664 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">103008 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">shouldRedirectToLoginWhenOpenReportsWithoutLogin</span>
+                <span class="method-start">103826 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=shouldRedirectToLoginWhenOpenReportsWithoutLogin status=SUCCESS method=ReportingAnd...)</span>
+                <span class="method-start">105961 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">106320 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">shouldReloadPhongBanOptionsWhenSelectKhoaInHrReport</span>
+                <span class="method-start">107064 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=shouldReloadPhongBanOptionsWhenSelectKhoaInHrReport status=SUCCESS method=Reporting...)</span>
+                <span class="method-start">110360 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">110758 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">shouldShowAllReportCardsAndViewButtons</span>
+                <span class="method-start">111541 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=shouldShowAllReportCardsAndViewButtons status=FAILURE method=ReportingAndHrMoreTest...)</span>
+                <span class="method-start">113884 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">114255 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">shouldShowDefaultFiltersNotBlankInHrReport</span>
+                <span class="method-start">114979 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=shouldShowDefaultFiltersNotBlankInHrReport status=SUCCESS method=ReportingAndHrMore...)</span>
+                <span class="method-start">117584 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.sms.automation.tests.AttendanceAndScheduleMoreTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">117955 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">shouldChangeTimeRangeAndStillShowScheduleTable</span>
+                <span class="method-start">118760 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=shouldChangeTimeRangeAndStillShowScheduleTable status=FAILURE method=AttendanceAndS...)</span>
+                <span class="method-start">121378 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">121743 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">shouldChangeTimeRangeInAttendancePopup</span>
+                <span class="method-start">122436 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=shouldChangeTimeRangeInAttendancePopup status=FAILURE method=AttendanceAndScheduleM...)</span>
+                <span class="method-start">145190 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">145529 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">shouldChangeTimeRangeInScheduleReport</span>
+                <span class="method-start">146413 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=shouldChangeTimeRangeInScheduleReport status=FAILURE method=AttendanceAndScheduleMo...)</span>
+                <span class="method-start">149118 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">149521 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">shouldFilterAttendanceByKhoa</span>
+                <span class="method-start">150264 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=shouldFilterAttendanceByKhoa status=FAILURE method=AttendanceAndScheduleMoreTest.sh...)</span>
+                <span class="method-start">152781 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">153152 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">shouldFilterAttendanceByPhongBan</span>
+                <span class="method-start">153937 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=shouldFilterAttendanceByPhongBan status=FAILURE method=AttendanceAndScheduleMoreTes...)</span>
+                <span class="method-start">176630 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">176988 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">shouldFilterScheduleByCaLamAndRenderTable</span>
+                <span class="method-start">177762 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=shouldFilterScheduleByCaLamAndRenderTable status=FAILURE method=AttendanceAndSchedu...)</span>
+                <span class="method-start">202002 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">202389 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">shouldFilterScheduleByChucVuAndRenderTable</span>
+                <span class="method-start">203201 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=shouldFilterScheduleByChucVuAndRenderTable status=FAILURE method=AttendanceAndSched...)</span>
+                <span class="method-start">226774 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">227207 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">shouldFilterScheduleByKhoaPhongBanChucVuAndRenderTable</span>
+                <span class="method-start">228061 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=shouldFilterScheduleByKhoaPhongBanChucVuAndRenderTable status=FAILURE method=Attend...)</span>
+                <span class="method-start">253178 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">253533 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">shouldOpenAttendancePopupAndShowBasicUI</span>
+                <span class="method-start">254374 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=shouldOpenAttendancePopupAndShowBasicUI status=FAILURE method=AttendanceAndSchedule...)</span>
+                <span class="method-start">277038 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">277424 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">shouldOpenScheduleReportPopupAndShowBasicUI</span>
+                <span class="method-start">278302 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=shouldOpenScheduleReportPopupAndShowBasicUI status=FAILURE method=AttendanceAndSche...)</span>
+                <span class="method-start">300989 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">301389 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">shouldReloadPhongBanOptionsWhenSelectKhoaInSchedule</span>
+                <span class="method-start">302304 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=shouldReloadPhongBanOptionsWhenSelectKhoaInSchedule status=SUCCESS method=Attendanc...)</span>
+                <span class="method-start">306428 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">306773 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">shouldShowDefaultTimeRangeAndStats</span>
+                <span class="method-start">307622 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=shouldShowDefaultTimeRangeAndStats status=FAILURE method=AttendanceAndScheduleMoreT...)</span>
+                <span class="method-start">330605 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">330976 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">shouldShowSummarySectionInScheduleReport</span>
+                <span class="method-start">331951 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=shouldShowSummarySectionInScheduleReport status=SUCCESS method=AttendanceAndSchedul...)</span>
+                <span class="method-start">334577 ms</span>
+              </div> <!-- configuration-method after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

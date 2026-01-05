@@ -1,0 +1,48 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+
+<suite name="SMS Reporting Automation Suite" parallel="false" verbose="1">
+
+  <listeners>
+    <listener class-name="com.sms.automation.listeners.TestCaseConsoleListener"/>
+  </listeners>
+
+
+  <test name="Reporting - Smoke">
+    <classes>
+      <class name="com.sms.automation.tests.ReportingSmokeTest"/>
+    </classes>
+  </test>
+
+  <test name="Reporting - Department Employee Report">
+    <classes>
+      <class name="com.sms.automation.tests.DepartmentEmployeeReportTest"/>
+    </classes>
+  </test>
+
+  <test name="Reporting - Attendance Statistics">
+    <classes>
+      <class name="com.sms.automation.tests.AttendanceStatisticsTest"/>
+    </classes>
+  </test>
+
+  <test name="Reporting - Schedule Report">
+    <classes>
+      <class name="com.sms.automation.tests.ScheduleReportTest"/>
+    </classes>
+  </test>
+
+  <!-- Added: File 3 (More tests for /reports + HR report) -->
+  <test name="Reporting - Reports + HR (More)">
+    <classes>
+      <class name="com.sms.automation.tests.ReportingAndHrMoreTest"/>
+    </classes>
+  </test>
+
+  <!-- Added: File 4 (More tests for Attendance + Schedule) -->
+  <test name="Reporting - Attendance + Schedule (More)">
+    <classes>
+      <class name="com.sms.automation.tests.AttendanceAndScheduleMoreTest"/>
+    </classes>
+  </test>
+
+</suite>

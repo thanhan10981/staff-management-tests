@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [SMS Reporting Automation Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <listeners>
+    <listener class-name="com.sms.automation.listeners.TestCaseConsoleListener"/>
+  </listeners>
+  <test thread-count="5" name="Reporting - Reports + HR (More)(failed)" verbose="0">
+    <classes>
+      <class name="com.sms.automation.tests.ReportingAndHrMoreTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="shouldOpenHrReportPopupAndShowBasicUI"/>
+          <include name="shouldFilterHrReportByMultipleFilters"/>
+          <include name="shouldFilterHrReportByChucVu"/>
+          <include name="setUp"/>
+          <include name="shouldShowAllReportCardsAndViewButtons"/>
+          <include name="shouldFilterHrReportByPhongBan"/>
+          <include name="shouldFilterHrReportByKhoa"/>
+        </methods>
+      </class> <!-- com.sms.automation.tests.ReportingAndHrMoreTest -->
+    </classes>
+  </test> <!-- Reporting - Reports + HR (More)(failed) -->
+  <test thread-count="5" name="Reporting - Attendance + Schedule (More)(failed)" verbose="0">
+    <classes>
+      <class name="com.sms.automation.tests.AttendanceAndScheduleMoreTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="shouldFilterScheduleByKhoaPhongBanChucVuAndRenderTable"/>
+          <include name="shouldFilterScheduleByCaLamAndRenderTable"/>
+          <include name="shouldShowDefaultTimeRangeAndStats"/>
+          <include name="setUp"/>
+          <include name="shouldChangeTimeRangeAndStillShowScheduleTable"/>
+          <include name="shouldFilterAttendanceByPhongBan"/>
+          <include name="shouldOpenScheduleReportPopupAndShowBasicUI"/>
+          <include name="shouldChangeTimeRangeInScheduleReport"/>
+          <include name="shouldOpenAttendancePopupAndShowBasicUI"/>
+          <include name="shouldFilterAttendanceByKhoa"/>
+          <include name="shouldChangeTimeRangeInAttendancePopup"/>
+          <include name="shouldFilterScheduleByChucVuAndRenderTable"/>
+        </methods>
+      </class> <!-- com.sms.automation.tests.AttendanceAndScheduleMoreTest -->
+    </classes>
+  </test> <!-- Reporting - Attendance + Schedule (More)(failed) -->
+</suite> <!-- Failed suite [SMS Reporting Automation Suite] -->
