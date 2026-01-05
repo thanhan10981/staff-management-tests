@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="15" passed="11" failed="4" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-05T22:04:38 ICT" name="HRM Test Suite" finished-at="2026-01-05T22:05:54 ICT" duration-ms="75913">
+    <groups>
+    </groups>
+    <test started-at="2026-01-05T22:04:38 ICT" name="All Tests" finished-at="2026-01-05T22:05:54 ICT" duration-ms="75913">
+      <class name="tests.EmployeeTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.EmployeeTest@2d1ef81a]" started-at="2026-01-05T22:04:38 ICT" name="setup" finished-at="2026-01-05T22:04:40 ICT" duration-ms="2103" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="setupEmployee()[pri:0, instance:tests.EmployeeTest@2d1ef81a]" started-at="2026-01-05T22:04:40 ICT" name="setupEmployee" finished-at="2026-01-05T22:04:44 ICT" duration-ms="4312" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupEmployee -->
+        <test-method signature="U1_1_1_totalEmployeeCardDisplayed()[pri:1, instance:tests.EmployeeTest@2d1ef81a]" started-at="2026-01-05T22:04:44 ICT" name="U1_1_1_totalEmployeeCardDisplayed" finished-at="2026-01-05T22:04:44 ICT" duration-ms="46" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- U1_1_1_totalEmployeeCardDisplayed -->
+        <test-method signature="U1_1_2_activeEmployeeCardDisplayed()[pri:2, instance:tests.EmployeeTest@2d1ef81a]" started-at="2026-01-05T22:04:44 ICT" name="U1_1_2_activeEmployeeCardDisplayed" finished-at="2026-01-05T22:04:44 ICT" duration-ms="21" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- U1_1_2_activeEmployeeCardDisplayed -->
+        <test-method signature="U1_1_3_resignedEmployeeCardDisplayed()[pri:3, instance:tests.EmployeeTest@2d1ef81a]" started-at="2026-01-05T22:04:44 ICT" name="U1_1_3_resignedEmployeeCardDisplayed" finished-at="2026-01-05T22:04:44 ICT" duration-ms="23" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- U1_1_3_resignedEmployeeCardDisplayed -->
+        <test-method signature="U1_1_4_newEmployeeCardDisplayed()[pri:4, instance:tests.EmployeeTest@2d1ef81a]" started-at="2026-01-05T22:04:44 ICT" name="U1_1_4_newEmployeeCardDisplayed" finished-at="2026-01-05T22:04:44 ICT" duration-ms="24" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- U1_1_4_newEmployeeCardDisplayed -->
+        <test-method signature="U1_1_5_searchByName()[pri:5, instance:tests.EmployeeTest@2d1ef81a]" started-at="2026-01-05T22:04:44 ICT" name="U1_1_5_searchByName" finished-at="2026-01-05T22:04:54 ICT" duration-ms="9466" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- U1_1_5_searchByName -->
+        <test-method signature="U1_1_6_searchByEmployeeId()[pri:6, instance:tests.EmployeeTest@2d1ef81a]" started-at="2026-01-05T22:04:54 ICT" name="U1_1_6_searchByEmployeeId" finished-at="2026-01-05T22:04:58 ICT" duration-ms="4464" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- U1_1_6_searchByEmployeeId -->
+        <test-method signature="U1_1_7_filterByStatus()[pri:7, instance:tests.EmployeeTest@2d1ef81a]" started-at="2026-01-05T22:04:58 ICT" name="U1_1_7_filterByStatus" finished-at="2026-01-05T22:05:03 ICT" duration-ms="4474" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- U1_1_7_filterByStatus -->
+        <test-method signature="U1_1_8_filterCombination()[pri:8, instance:tests.EmployeeTest@2d1ef81a]" started-at="2026-01-05T22:05:03 ICT" name="U1_1_8_filterCombination" finished-at="2026-01-05T22:05:08 ICT" duration-ms="5388" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[Cannot locate option with index: 1
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21'
+Driver info: driver.version: unknown]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: Cannot locate option with index: 1
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21'
+Driver info: driver.version: unknown
+at org.openqa.selenium.support.ui.Select.setSelectedByIndex(Select.java:303)
+at org.openqa.selenium.support.ui.Select.selectByIndex(Select.java:179)
+at page.EmployeePage.selectViTriByIndex(EmployeePage.java:126)
+at tests.EmployeeTest.U1_1_8_filterCombination(EmployeeTest.java:83)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- U1_1_8_filterCombination -->
+        <test-method signature="U1_1_9_resetFilters()[pri:9, instance:tests.EmployeeTest@2d1ef81a]" started-at="2026-01-05T22:05:08 ICT" name="U1_1_9_resetFilters" finished-at="2026-01-05T22:05:18 ICT" duration-ms="9430" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- U1_1_9_resetFilters -->
+        <test-method signature="U1_1_10_tableHasCorrectColumns()[pri:10, instance:tests.EmployeeTest@2d1ef81a]" started-at="2026-01-05T22:05:18 ICT" name="U1_1_10_tableHasCorrectColumns" finished-at="2026-01-05T22:05:18 ICT" duration-ms="569" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- U1_1_10_tableHasCorrectColumns -->
+        <test-method signature="U1_1_11_selectOneRow_checkbox()[pri:11, instance:tests.EmployeeTest@2d1ef81a]" started-at="2026-01-05T22:05:18 ICT" name="U1_1_11_selectOneRow_checkbox" finished-at="2026-01-05T22:05:27 ICT" duration-ms="8531" status="FAIL">
+          <exception class="java.lang.RuntimeException">
+            <message>
+              <![CDATA[Không có checkbox dòng nào!]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.RuntimeException: Không có checkbox dòng nào!
+at page.EmployeePage.clickFirstRowCheckbox(EmployeePage.java:151)
+at tests.EmployeeTest.U1_1_11_selectOneRow_checkbox(EmployeeTest.java:115)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.RuntimeException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- U1_1_11_selectOneRow_checkbox -->
+        <test-method signature="U1_1_12_selectAll_checkboxHeader()[pri:12, instance:tests.EmployeeTest@2d1ef81a]" started-at="2026-01-05T22:05:27 ICT" name="U1_1_12_selectAll_checkboxHeader" finished-at="2026-01-05T22:05:31 ICT" duration-ms="4639" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- U1_1_12_selectAll_checkboxHeader -->
+        <test-method signature="U1_1_13_unselectUpdateCount()[pri:13, instance:tests.EmployeeTest@2d1ef81a]" started-at="2026-01-05T22:05:31 ICT" name="U1_1_13_unselectUpdateCount" finished-at="2026-01-05T22:05:40 ICT" duration-ms="8597" status="FAIL">
+          <exception class="java.lang.RuntimeException">
+            <message>
+              <![CDATA[Không có checkbox dòng nào!]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.RuntimeException: Không có checkbox dòng nào!
+at page.EmployeePage.clickFirstRowCheckbox(EmployeePage.java:151)
+at tests.EmployeeTest.U1_1_13_unselectUpdateCount(EmployeeTest.java:135)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.RuntimeException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- U1_1_13_unselectUpdateCount -->
+        <test-method signature="U1_1_14_deleteSelectedDisabledWhenNoneSelected()[pri:14, instance:tests.EmployeeTest@2d1ef81a]" started-at="2026-01-05T22:05:40 ICT" name="U1_1_14_deleteSelectedDisabledWhenNoneSelected" finished-at="2026-01-05T22:05:44 ICT" duration-ms="3526" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- U1_1_14_deleteSelectedDisabledWhenNoneSelected -->
+        <test-method signature="U1_1_25_actionMenuHasItems()[pri:15, instance:tests.EmployeeTest@2d1ef81a]" started-at="2026-01-05T22:05:44 ICT" name="U1_1_25_actionMenuHasItems" finished-at="2026-01-05T22:05:52 ICT" duration-ms="8579" status="FAIL">
+          <exception class="java.lang.RuntimeException">
+            <message>
+              <![CDATA[Không có action icon 3 chấm!]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.RuntimeException: Không có action icon 3 chấm!
+at page.EmployeePage.openActionMenuFirstRow(EmployeePage.java:182)
+at tests.EmployeeTest.U1_1_25_actionMenuHasItems(EmployeeTest.java:157)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.RuntimeException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- U1_1_25_actionMenuHasItems -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.EmployeeTest@2d1ef81a]" started-at="2026-01-05T22:05:52 ICT" name="tearDown" finished-at="2026-01-05T22:05:54 ICT" duration-ms="1623" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.EmployeeTest -->
+    </test> <!-- All Tests -->
+  </suite> <!-- HRM Test Suite -->
+</testng-results>

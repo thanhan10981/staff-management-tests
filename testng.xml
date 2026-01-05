@@ -1,0 +1,10 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="HRM Test Suite">
+
+    <test name="All Tests">
+        <classes>
+            <class name="tests.EmployeeTest"/>
+        </classes>
+    </test>
+
+</suite>
